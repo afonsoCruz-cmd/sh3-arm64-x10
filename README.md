@@ -85,6 +85,8 @@ Coloque o novo binário junto de `sh3.exe` e `data/`, sem sobrescrever seu backu
 chmod +x sh3-arm64
 ./sh3-arm64
 ```
+<img width="849" height="460" alt="Screenshot_2" src="https://github.com/user-attachments/assets/b5ef8356-8cfd-4b23-9933-5a3195d9a065" />
+
 
 Também é possível passar o diretório do jogo como primeiro argumento. Configuração, logs e checklist visual estão em `docs/X10.md`.
 

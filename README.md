@@ -5,7 +5,7 @@
 
 # Silent Hill 3 ARM64 — Game Stick X10
 
-<img width="1281" height="796" alt="Screenshot_1" src="https://github.com/user-attachments/assets/92a8805e-4958-4295-8915-a86989cb33e9" />
+<img width="1245" height="791" alt="Screenshot_1" src="https://github.com/user-attachments/assets/bfb90ac7-d19e-4392-9b4a-796b8bad3790" />
 </div>
 
 Port do PC de *Silent Hill 3* baseado no `sh3-nx-0.06`, com o jogo x86 **recompilado estaticamente para C** e depois compilado para AArch64. Usa SDL2 e OpenGL ES 3.2 no Mali-G31. **Não é emulador, Wine nem tradução JIT.**

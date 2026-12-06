@@ -1,10 +1,12 @@
-# 
+<div align="center">
 <img width="933" height="105" alt="logo" src="https://github.com/user-attachments/assets/60fed85c-87a8-4cd5-bec4-29f2ad8ab187" />
-Silent Hill 3 ARM64 — Game Stick X10
+
+# Silent Hill 3 ARM64 — Game Stick X10
 
 <img width="1245" height="791" alt="Screenshot_1" src="https://github.com/user-attachments/assets/ae578e19-ca3f-4d68-84d7-0aad5beae698" />
 
 <img width="1426" height="752" alt="Screenshot_3" src="https://github.com/user-attachments/assets/e2390b12-cfb0-46a2-bcf8-0c0d0c7d573f" />
+</div>
 
 
 

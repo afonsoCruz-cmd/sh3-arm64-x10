@@ -1,12 +1,4 @@
-<div align="center">
-<img width="933" height="105" alt="logo" src="https://github.com/user-attachments/assets/f5fdaa15-9f15-48ad-b40d-be76983f0444" />
-
-
-
 # Silent Hill 3 ARM64 — Game Stick X10
-
-<img width="1245" height="791" alt="Screenshot_1" src="https://github.com/user-attachments/assets/bfb90ac7-d19e-4392-9b4a-796b8bad3790" />
-</div>
 
 Port do PC de *Silent Hill 3* baseado no `sh3-nx-0.06`, com o jogo x86 **recompilado estaticamente para C** e depois compilado para AArch64. Usa SDL2 e OpenGL ES 3.2 no Mali-G31. **Não é emulador, Wine nem tradução JIT.**
 
@@ -85,8 +77,6 @@ Coloque o novo binário junto de `sh3.exe` e `data/`, sem sobrescrever seu backu
 chmod +x sh3-arm64
 ./sh3-arm64
 ```
-<img width="849" height="460" alt="Screenshot_2" src="https://github.com/user-attachments/assets/b5ef8356-8cfd-4b23-9933-5a3195d9a065" />
-
 
 Também é possível passar o diretório do jogo como primeiro argumento. Configuração, logs e checklist visual estão em `docs/X10.md`.
 

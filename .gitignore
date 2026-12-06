@@ -1,0 +1,15 @@
+.venv/
+build/
+dist/
+/game/
+src/recomp/gen/
+sysroot-x10/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.nro
+sh3-progs.bin
+*.snap
+*.bak
+.DS_Store

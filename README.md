@@ -1,2 +1,0 @@
-# sh3-arm64-x10
-Port SH3 to ARM64 GAMESTICK x10 PRO

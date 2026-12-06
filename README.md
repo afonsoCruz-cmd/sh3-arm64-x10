@@ -2,7 +2,8 @@
 <img width="933" height="105" alt="logo" src="https://github.com/user-attachments/assets/60fed85c-87a8-4cd5-bec4-29f2ad8ab187" />
 Silent Hill 3 ARM64 — Game Stick X10
 
-<img width="849" height="460" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c1cc4925-c082-4534-8869-985d84b9c606" />
+<img width="1245" height="791" alt="Screenshot_1" src="https://github.com/user-attachments/assets/ae578e19-ca3f-4d68-84d7-0aad5beae698" />
+
 <img width="1426" height="752" alt="Screenshot_3" src="https://github.com/user-attachments/assets/e2390b12-cfb0-46a2-bcf8-0c0d0c7d573f" />
 
 
@@ -84,6 +85,8 @@ Coloque o novo binário junto de `sh3.exe` e `data/`, sem sobrescrever seu backu
 chmod +x sh3-arm64
 ./sh3-arm64
 ```
+<img width="849" height="460" alt="Screenshot_2" src="https://github.com/user-attachments/assets/51316297-cc4f-4e83-80c2-573e16c38c25" />
+
 
 Também é possível passar o diretório do jogo como primeiro argumento. Configuração, logs e checklist visual estão em `docs/X10.md`.
 
